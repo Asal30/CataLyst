@@ -1,0 +1,22 @@
+severity_bins:
+  0: "very_clear"
+  1: "mild"
+  2: "low"
+  3: "moderate"
+  4: "severe"
+  5: "very_severe"
+
+# 0.0 = Best Quality (Clear), 1.0 = Worst Quality (Opaque/Blurry)
+thresholds:
+  - grade: 0
+    max_score: 0.15
+  - grade: 1
+    max_score: 0.30
+  - grade: 2
+    max_score: 0.50
+  - grade: 3
+    max_score: 0.70
+  - grade: 4
+    max_score: 0.85
+  - grade: 5
+    max_score: 1.00
